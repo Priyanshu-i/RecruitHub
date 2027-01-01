@@ -1,11 +1,39 @@
 {
-  "name": "recruithub-monorepo",
-  "version": "1.0.0",
+  "name": "recruithub",
+  "version": "2.0.0",
   "private": true,
-  "description": "RecruitHub - Production-Ready Full-Stack Campus Placement Portal",
+  "description": "RecruitHub - Campus Placement Portal built with Next.js, Material 3 UI and Neon Postgres",
   "scripts": {
-    "server": "npm --prefix server run dev",
-    "client": "npm --prefix client run dev",
-    "seed": "npm --prefix server run seed"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:seed": "node scripts/seed.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.10.0",
+    "class-variance-authority": "^0.7.1",
+    "cn": "^0.5.2",
+    "drizzle-orm": "^0.45.4",
+    "lucide-react": "^1.98.0",
+    "next": "^16.5.3",
+    "next-themes": "^0.4.6",
+    "pg": "^8.16.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.8.0",
+    "shadcn": "^4.24.1",
+    "sonner": "^2.0.8",
+    "tw-animate-css": "^1.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.3.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.2"
   }
 }
